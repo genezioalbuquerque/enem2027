@@ -1,0 +1,16 @@
+PLATAFORMA ENEM 2027 NO NOTEBOOK (funciona sem internet)
+
+1. Copie esta pasta para um lugar fixo, por exemplo Documentos.
+2. Abra o arquivo Plataforma_ENEM_2027.html no Chrome ou no Edge (duplo clique).
+3. Para ficar como aplicativo:
+   - Chrome: menu de três pontos > Transmitir, salvar e compartilhar > Criar atalho > marque "Abrir como janela".
+   - Edge: menu de três pontos > Aplicativos > Instalar este site como um aplicativo.
+   O atalho vai para a área de trabalho e abre numa janela própria, com ícone.
+
+PASSAR O PROGRESSO ATUAL
+Na plataforma que você usa hoje, vá à aba Dados e clique em "Exportar backup (.json)".
+Na versão do notebook, aba Dados, clique em "Importar" e escolha esse arquivo.
+
+OBSERVAÇÕES
+- O progresso fica salvo no navegador do notebook. Não mova o arquivo de pasta depois de começar, senão o navegador trata como outro endereço e o progresso parece sumir. Faça backup de vez em quando.
+- Sem internet, só as fontes mudam um pouco. Todo o resto funciona.
